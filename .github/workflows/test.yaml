@@ -1,7 +1,11 @@
 name: CI
-on:  [workflow_dispatch, pull_request, push]
+on: [workflow_dispatch, pull_request, push]
+
+permissions:
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    steps: [uses: fastai/workflows/nbdev-ci@master]
+    steps:
+      - uses: lawwu/actions/test-nbdev@6e5cc62e5195a4ff32578df24a78597377dc14c7 # test-nbdev/v1.0.1
