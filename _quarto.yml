@@ -1,9 +1,11 @@
-
-ipynb-filters: [nbdev_filter]
+execute:
+  enabled: false
 
 project:
   type: website
   output-dir: _docs
+  render:
+    - "*.ipynb"
   preview:
     port: 3000
     browser: false
@@ -15,11 +17,12 @@ format:
     toc: true
 
 website:
-  title: "nbdev"
+  site-url: https://lawwu.github.io/nbdevtest/
+  title: "nbdev_test"
   twitter-card: true
   reader-mode: true
   repo-branch: master
-  repo-url: https://github.com/fastai/nbdev
+  repo-url: https://github.com/lawwu/nbdevtest
   repo-actions: [issue]
   navbar:
     background: primary
@@ -29,9 +32,9 @@ website:
         file: index.ipynb
     right:
       - icon: github
-        href: https://github.com/fastai/nbdev/
+        href: https://github.com/lawwu/nbdevtest/
   sidebar:
     style: "floating"
 
-metadata-files: 
+metadata-files:
   - sidebar.yml
